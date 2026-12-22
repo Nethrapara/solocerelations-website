@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Soloce Relations — done-for-you advertising for small businesses in Montgomery, Pike Road, and Prattville, Alabama. Contact Nethra at nethra@solocerelations.com." />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <title>Soloce Relations — Advertising for Small Businesses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --navy: #16283f;
+        --navy-deep: #0e1c2e;
+        --gold: #b08d3e;
+        --gold-bright: #c9a44e;
+        --paper: #fbfaf7;
+        --ink: #1d2733;
+        --ink-soft: #4c5a68;
+        --line: #e2ddd1;
+        --card: #ffffff;
+        --band: #16283f;
+        --band-ink: #f2ede1;
+        --band-soft: #b9c4d1;
+        --btn-ink: #ffffff;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --navy: #dbe4ee;
+          --navy-deep: #ffffff;
+          --gold: #c9a44e;
+          --gold-bright: #d9ba6a;
+          --paper: #0d1622;
+          --ink: #e9edf2;
+          --ink-soft: #a7b4c2;
+          --line: #263448;
+          --card: #14212f;
+          --band: #0a121d;
+          --band-ink: #f2ede1;
+          --band-soft: #9fb0c2;
+          --btn-ink: #0e1c2e;
+          color-scheme: dark;
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Jost", "Avenir Next", "Segoe UI", sans-serif;
+        font-weight: 400;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      ::selection { background: var(--gold); color: #fff; }
+
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+      /* ---------- header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--paper) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav {
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 16px; padding: 16px 0;
+      }
+      .wordmark {
+        font-family: "Marcellus", "Times New Roman", serif;
+        font-size: 1.45rem; letter-spacing: .04em; color: var(--navy);
+        text-decoration: none; white-space: nowrap;
+      }
+      .wordmark span { color: var(--gold); }
+      .nav-links { display: flex; align-items: center; gap: 28px; }
+      .nav-links a {
+        text-decoration: none; font-size: .95rem; letter-spacing: .05em;
+        text-transform: uppercase; color: var(--ink-soft); font-weight: 500;
+      }
+      .nav-links a:hover { color: var(--gold); }
+      .nav-links a.cta {
+        background: var(--navy); color: var(--btn-ink);
+        padding: 10px 20px; border-radius: 999px; text-transform: none;
+        letter-spacing: .02em; font-size: .98rem;
+      }
+      @media (prefers-color-scheme: dark) { .nav-links a.cta { background: var(--gold); } }
+      .nav-links a.cta:hover { background: var(--gold); color: #fff; }
+      @media (max-width: 640px) {
+        .nav-links a:not(.cta) { display: none; }
+        .wordmark { font-size: 1.25rem; }
+      }
+
+      /* ---------- hero ---------- */
+      .hero { padding: 72px 0 84px; }
+      .hero-grid {
+        display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center;
+      }
+      .hero-eyebrow {
+        display: flex; align-items: center; gap: 12px;
+        font-size: .86rem; letter-spacing: .22em; text-transform: uppercase;
+        color: var(--gold); font-weight: 600; margin: 0 0 22px;
+      }
+      .hero-eyebrow::before { content: ""; width: 38px; height: 1px; background: var(--gold); }
+      h1 {
+        font-family: "Marcellus", "Times New Roman", serif;
+        font-weight: 400; color: var(--navy);
+        font-size: clamp(2.4rem, 5.2vw, 3.7rem);
+        line-height: 1.14; margin: 0 0 22px; letter-spacing: .01em;
+      }
+      h1 em { font-style: normal; color: var(--gold); }
+      .hero p.lede { font-size: 1.18rem; color: var(--ink-soft); margin: 0 0 34px; max-width: 34rem; font-weight: 300; }
+      .hero p.lede strong { font-weight: 500; color: var(--ink); }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+      .btn {
+        display: inline-flex; align-items: center; gap: 9px;
+        padding: 14px 28px; border-radius: 999px; text-decoration: none;
+        font-size: 1rem; font-weight: 500; letter-spacing: .02em;
+        border: 1px solid transparent; cursor: pointer; font-family: inherit;
+        transition: background .2s ease, color .2s ease, border-color .2s ease;
+      }
+      .btn-solid { background: var(--navy); color: var(--btn-ink); }
+      @media (prefers-color-scheme: dark) { .btn-solid { background: var(--gold); } }
+      .btn-solid:hover { background: var(--gold); color: #fff; }
+      .btn-ghost { border-color: var(--line); color: var(--navy); background: transparent; }
+      .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+      .hero-note { margin: 20px 0 0; font-size: .95rem; color: var(--ink-soft); }
+      .hero-note a { color: var(--gold); text-decoration: none; font-weight: 500; }
+      .hero-note a:hover { text-decoration: underline; }
+
+      .hero-photo { position: relative; }
+      .hero-photo img {
+        width: 100%; aspect-ratio: 4 / 3.4; object-fit: cover;
+        border-radius: 6px 64px 6px 6px;
+      }
+      .hero-photo::after {
+        content: ""; position: absolute; inset: 18px -18px -18px 18px;
+        border: 1px solid var(--gold); border-radius: 6px 64px 6px 6px;
+        z-index: -1; opacity: .55;
+      }
+      @media (max-width: 860px) {
+        .hero { padding: 48px 0 60px; }
+        .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+        .hero-photo { max-width: 520px; }
+        .hero-photo::after { display: none; }
+      }
+
+      /* ---------- section scaffolding ---------- */
+      section { padding: 76px 0; }
+      .sec-head { max-width: 40rem; margin-bottom: 44px; }
+      .sec-label {
+        font-size: .84rem; letter-spacing: .24em; text-transform: uppercase;
+        color: var(--gold); font-weight: 600; margin: 0 0 12px;
+      }
+      h2 {
+        font-family: "Marcellus", "Times New Roman", serif; font-weight: 400;
+        color: var(--navy); font-size: clamp(1.8rem, 3.6vw, 2.5rem);
+        line-height: 1.2; margin: 0 0 12px;
+      }
+      .sec-head p { color: var(--ink-soft); margin: 0; font-size: 1.06rem; font-weight: 300; }
+
+      /* ---------- services ---------- */
+      .services { border-top: 1px solid var(--line); }
+      .svc-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
+      .svc {
+        display: grid; grid-template-columns: auto 1fr; gap: 20px;
+        padding: 30px 0; border-top: 1px solid var(--line);
+      }
+      .svc:nth-child(-n+2) { border-top: none; padding-top: 6px; }
+      .svc-num {
+        font-family: "Marcellus", serif; font-size: 1.05rem; color: var(--gold);
+        border: 1px solid var(--gold); border-radius: 999px;
+        width: 44px; height: 44px; display: grid; place-items: center; flex: none;
+      }
+      .svc h3 { margin: 4px 0 8px; font-size: 1.22rem; font-weight: 500; color: var(--navy); letter-spacing: .01em; }
+      .svc p { margin: 0; color: var(--ink-soft); font-weight: 300; }
+      .svc ul { margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+      .svc ul li {
+        font-size: .85rem; letter-spacing: .03em; color: var(--ink-soft);
+        border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px;
+      }
+      @media (max-width: 760px) {
+        .svc-list { grid-template-columns: 1fr; }
+        .svc:nth-child(2) { border-top: 1px solid var(--line); padding-top: 30px; }
+      }
+
+      /* ---------- why band ---------- */
+      .band { background: var(--band); color: var(--band-ink); }
+      .band h2 { color: var(--band-ink); }
+      .band .sec-head p { color: var(--band-soft); }
+      .band-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+      .band-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+      .why-list { list-style: none; margin: 0; padding: 0; }
+      .why-list li {
+        display: grid; grid-template-columns: auto 1fr; gap: 16px;
+        padding: 18px 0; border-top: 1px solid rgba(201, 164, 78, .28);
+      }
+      .why-list li:first-child { border-top: none; padding-top: 2px; }
+      .why-list svg { margin-top: 4px; flex: none; }
+      .why-list strong { display: block; font-weight: 500; font-size: 1.08rem; letter-spacing: .01em; }
+      .why-list span { color: var(--band-soft); font-weight: 300; }
+      @media (max-width: 860px) { .band-grid { grid-template-columns: 1fr; gap: 36px; } }
+
+      /* ---------- steps ---------- */
+      .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+      .step { border-top: 2px solid var(--gold); padding-top: 20px; }
+      .step .k { font-size: .84rem; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+      .step h3 { margin: 10px 0 8px; font-size: 1.25rem; font-weight: 500; color: var(--navy); }
+      .step p { margin: 0; color: var(--ink-soft); font-weight: 300; }
+      @media (max-width: 760px) { .steps { grid-template-columns: 1fr; gap: 28px; } }
+
+      /* ---------- contact ---------- */
+      .contact { border-top: 1px solid var(--line); }
+      .contact-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+        padding: clamp(28px, 5vw, 56px);
+        display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px;
+      }
+      .contact-card h2 { margin-bottom: 14px; }
+      .contact-card p { color: var(--ink-soft); font-weight: 300; margin: 0 0 26px; }
+      .email-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+      .email-big {
+        font-family: "Marcellus", serif; font-size: clamp(1.15rem, 3vw, 1.5rem);
+        color: var(--navy); text-decoration: none; letter-spacing: .01em;
+        border-bottom: 1px solid var(--gold); padding-bottom: 2px; word-break: break-all;
+      }
+      .email-big:hover { color: var(--gold); }
+      .copy-btn {
+        display: inline-flex; align-items: center; gap: 7px;
+        border: 1px solid var(--line); background: transparent; color: var(--ink-soft);
+        border-radius: 999px; padding: 8px 16px; font: inherit; font-size: .9rem; cursor: pointer;
+      }
+      .copy-btn:hover { border-color: var(--gold); color: var(--gold); }
+      .copy-btn.copied { border-color: var(--gold); color: var(--gold); }
+      .contact-side { border-left: 1px solid var(--line); padding-left: 48px; }
+      .contact-side dl { margin: 0; display: grid; gap: 22px; }
+      .contact-side dt {
+        font-size: .8rem; letter-spacing: .22em; text-transform: uppercase;
+        color: var(--gold); font-weight: 600; margin-bottom: 4px;
+      }
+      .contact-side dd { margin: 0; font-size: 1.05rem; }
+      .contact-side dd a { text-decoration: none; }
+      .contact-side dd a:hover { color: var(--gold); }
+      .contact-side dd small { display: block; color: var(--ink-soft); font-weight: 300; font-size: .95rem; }
+      @media (max-width: 860px) {
+        .contact-card { grid-template-columns: 1fr; gap: 36px; }
+        .contact-side { border-left: none; border-top: 1px solid var(--line); padding: 32px 0 0; }
+      }
+
+      footer {
+        border-top: 1px solid var(--line); padding: 28px 0 36px;
+        display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between;
+        font-size: .92rem; color: var(--ink-soft); font-weight: 300;
+      }
+      footer .f-brand { font-family: "Marcellus", serif; color: var(--navy); letter-spacing: .04em; }
+
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+      .hero-grid > div { animation: rise .7s ease both; }
+      .hero-photo { animation: rise .7s ease .12s both; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .hero-grid > div, .hero-photo { animation: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="wordmark" href="#top">Soloce <span>Relations</span></a>
+        <nav class="nav-links" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#why">Why Soloce</a>
+          <a href="#contact">Contact</a>
+          <a class="cta" href="mailto:nethra@solocerelations.com?subject=Free%2020-min%20chat%20—%20Soloce%20Relations">Free 20-min chat</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="hero-eyebrow">Soloce Relations · Alabama</p>
+            <h1>Your advertising, <em>handled</em> — so you can run your business.</h1>
+            <p class="lede">
+              Soloce Relations is a <strong>done-for-you advertising service for small businesses</strong>
+              in Montgomery, Pike Road, and Prattville. You keep doing what you do best —
+              we plan, create, and run the marketing that brings customers in.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-solid" href="mailto:nethra@solocerelations.com?subject=Free%2020-min%20chat%20—%20Soloce%20Relations">Book a free 20-min chat</a>
+              <a class="btn btn-ghost" href="#services">See services</a>
+            </div>
+            <p class="hero-note">Prefer to write first? Email
+              <a href="mailto:nethra@solocerelations.com">nethra@solocerelations.com</a>
+            </p>
+          </div>
+          <div class="hero-photo">
+            <img src="assets/hero.jpg" alt="A small business owner working on a laptop at the counter of her shop" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <section class="services" id="services">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label">Services</p>
+            <h2>Everything handled, start to finish</h2>
+            <p>Pick one service or hand over the whole lot — either way, you approve the plan and we do the work.</p>
+          </div>
+          <div class="svc-list">
+            <article class="svc reveal">
+              <div class="svc-num">01</div>
+              <div>
+                <h3>Social Media Advertising</h3>
+                <p>Paid campaigns on Facebook and Instagram that put your business in front of local customers — set up, targeted, and managed for you.</p>
+                <ul><li>Facebook ads</li><li>Instagram ads</li><li>Local targeting</li></ul>
+              </div>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-num">02</div>
+              <div>
+                <h3>Social Media Content</h3>
+                <p>Posts planned, written, designed, and published on a steady schedule, so your pages stay active even when you're busy.</p>
+                <ul><li>Content planning</li><li>Captions &amp; design</li><li>Scheduling</li></ul>
+              </div>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-num">03</div>
+              <div>
+                <h3>Local Campaigns &amp; Promotions</h3>
+                <p>Seasonal offers, new launches, and events promoted across the Montgomery, Pike Road, and Prattville area — timed and targeted to your customers.</p>
+                <ul><li>Promotions</li><li>Launches</li><li>Event publicity</li></ul>
+              </div>
+            </article>
+            <article class="svc reveal">
+              <div class="svc-num">04</div>
+              <div>
+                <h3>Brand &amp; Profile Polish</h3>
+                <p>A consistent, professional look across your social profiles and listings, so customers find a business that looks established and trustworthy.</p>
+                <ul><li>Profile setup</li><li>Brand look &amp; feel</li><li>Listing cleanup</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Soloce -->
+      <section class="band" id="why">
+        <div class="wrap">
+          <div class="band-grid">
+            <div class="band-photo reveal">
+              <img src="assets/local.jpg" alt="Two local shop owners talking inside their store" />
+            </div>
+            <div>
+              <div class="sec-head reveal" style="margin-bottom:26px">
+                <p class="sec-label">Why Soloce</p>
+                <h2>Small agency, on purpose</h2>
+                <p>Soloce works only with small businesses — and you always deal with the owner, never a call center.</p>
+              </div>
+              <ul class="why-list">
+                <li class="reveal">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11Z" stroke="#c9a44e" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" stroke="#c9a44e" stroke-width="1.6"/></svg>
+                  <div><strong>Local, truly</strong><span>Based in Pike Road, serving Montgomery, Pike Road, and Prattville — we know your customers because they're our neighbors.</span></div>
+                </li>
+                <li class="reveal">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="8" r="3.6" stroke="#c9a44e" stroke-width="1.6"/><path d="M4.5 20c1.4-3.4 4.2-5 7.5-5s6.1 1.6 7.5 5" stroke="#c9a44e" stroke-width="1.6" stroke-linecap="round"/></svg>
+                  <div><strong>You talk to the owner</strong><span>One point of contact from first chat to finished campaign — Nethra, directly.</span></div>
+                </li>
+                <li class="reveal">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19V9.5L12 4l8 5.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19Z" stroke="#c9a44e" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20.5v-6h5v6" stroke="#c9a44e" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                  <div><strong>Small businesses only</strong><span>Shops, salons, cafés, services, and trades — plans sized and priced for small-business budgets, not corporations.</span></div>
+                </li>
+                <li class="reveal">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" stroke="#c9a44e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <div><strong>Done for you</strong><span>Strategy, writing, design, posting, and ad management — handled end to end. You just approve and get back to work.</span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- How it works -->
+      <section id="how">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="sec-label">Getting started</p>
+            <h2>Three simple steps</h2>
+          </div>
+          <div class="steps">
+            <div class="step reveal">
+              <span class="k">Step one</span>
+              <h3>Free 20-minute chat</h3>
+              <p>Tell us about your business and what you'd like more of — customers, calls, bookings, foot traffic. No pressure, no obligation.</p>
+            </div>
+            <div class="step reveal">
+              <span class="k">Step two</span>
+              <h3>A plan that fits</h3>
+              <p>You get a clear, simple plan built around your goals and budget — and you approve everything before anything goes live.</p>
+            </div>
+            <div class="step reveal">
+              <span class="k">Step three</span>
+              <h3>We run it for you</h3>
+              <p>Campaigns launch, posts go out, and you get straightforward updates on what's working. You stay focused on your business.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <div class="contact-card reveal">
+            <div>
+              <p class="sec-label">Contact</p>
+              <h2>Let's talk about your business</h2>
+              <p>The fastest way to reach Soloce Relations is by email. Say hello, tell us a little about your business, and we'll set up your free 20-minute chat.</p>
+              <div class="email-row">
+                <a class="email-big" href="mailto:nethra@solocerelations.com">nethra@solocerelations.com</a>
+                <button class="copy-btn" id="copyEmail" type="button" aria-live="polite">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M5 15V6a2 2 0 0 1 2-2h9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                  <span id="copyLabel">Copy email</span>
+                </button>
+              </div>
+              <div class="hero-actions" style="margin-top:28px">
+                <a class="btn btn-solid" href="mailto:nethra@solocerelations.com?subject=Free%2020-min%20chat%20—%20Soloce%20Relations&amp;body=Hi%20Nethra%2C%0A%0AI%27d%20like%20to%20book%20a%20free%2020-minute%20chat%20about%20advertising%20for%20my%20business.%0A%0AMy%20business%3A%20%0AWhat%20I%27d%20like%20more%20of%3A%20%0A%0AThanks!">Book my free chat</a>
+              </div>
+            </div>
+            <div class="contact-side">
+              <dl>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:nethra@solocerelations.com">nethra@solocerelations.com</a>
+                  <small>Replies from Nethra, the owner</small></dd>
+                </div>
+                <div>
+                  <dt>Instagram</dt>
+                  <dd><a href="https://www.instagram.com/soloce_relations" target="_blank" rel="noopener">@soloce_relations</a>
+                  <small>Follow along for updates</small></dd>
+                </div>
+                <div>
+                  <dt>Service area</dt>
+                  <dd>Montgomery · Pike Road · Prattville
+                  <small>Alabama</small></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="wrap">
+      <footer>
+        <span class="f-brand">Soloce Relations LLC</span>
+        <span>Done-for-you advertising for small businesses · Pike Road, Alabama</span>
+        <span>© 2026 Soloce Relations LLC</span>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('copyEmail');
+        var label = document.getElementById('copyLabel');
+        var email = 'nethra@solocerelations.com';
+        btn.addEventListener('click', function () {
+          function done() {
+            label.textContent = 'Copied ✓';
+            btn.classList.add('copied');
+            setTimeout(function () {
+              label.textContent = 'Copy email';
+              btn.classList.remove('copied');
+            }, 2200);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(done, function () { fallback(); });
+          } else { fallback(); }
+          function fallback() {
+            var ta = document.createElement('textarea');
+            ta.value = email;
+            ta.style.position = 'fixed'; ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); done(); } catch (e) { label.textContent = email; }
+            document.body.removeChild(ta);
+          }
+        });
+
+      })();
+    </script>
+  </body>
+</html>
